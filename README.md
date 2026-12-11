@@ -18,8 +18,8 @@ on running models on embedded hardware.
 
 ### Background
 - M.Sc. Computational Modeling and Simulation (Visual Computing), TU Dresden
-- Master's thesis at Infineon Technologies and Institute of Automation (TU Dresden): lightweight vehicle tracking on the AURIX TC4Dx embedded platform
-  Published as open source in Infineon's DEEPCRAFT Model Zoo →
+- Master's thesis at Infineon Technologies and Institute of Automation (TU Dresden): lightweight vehicle tracking on the AURIX TC4Dx embedded platform.
+- Published as open source in Infineon's DEEPCRAFT Model Zoo →
   [VehicleTracker](https://github.com/Infineon/deepcraft-model-zoo-for-aurix/tree/main/VehicleTracker)
 
 ### Connect with me
