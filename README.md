@@ -1,25 +1,24 @@
 ## Hi, I am Raniya 👋
 
-Computer Vision Engineer specializing in embedded AI and autonomous driving systems.
+Computer Vision Research Engineer working on AI perception for spacecraft.
 
-Currently developing a lightweight vehicle tracking pipeline at Infineon Technologies 
-for the AURIX TC4Dx embedded platform as part of my Master's thesis at TU Dresden.
+I'm a Research Associate at TU Dresden, where I work on depth estimation and
+sensor fusion (RGB + ToF) for spacecraft and on-orbit perception, with a focus
+on running models on embedded hardware.
 
 ### What I work with
-
-- **Computer Vision:** PyTorch, OpenCV, NanoDet-M, MobileNet, U-Net, Object Detection
-- **Autonomous Driving:** CARLA Simulator, ROS, SLAM, ORB-SLAM2
-- **Deployment:** AWS, Docker, Flask, Embedded Systems
+- **Computer Vision:** PyTorch, OpenCV, U-Net, depth completion / super-resolution, semantic segmentation, object detection
+- **Space & Robotics:** spacecraft perception, synthetic-to-real transfer, ROS, SLAM, ORB-SLAM2, CARLA
+- **Deployment:** Embedded AI (quantisation, edge inference), Docker, AWS, Flask
 - **Languages:** Python, C++, Java
 
 ### Currently
+- Research on vision-based perception for spacecraft at TU Dresden
+- Building depth fusion, part recognition and sim-to-real experiments on public datasets
 
-- Working on vision-based vehicle tracking for embedded automotive platforms
-- Completing M.Sc. Visual Computing at TU Dresden, expected May 2026
-
-### Looking for
-
-Full-time roles in computer vision engineering, ADAS perception, or embedded AI from June 2026
+### Background
+- M.Sc. Computational Modeling and Simulation (Visual Computing), TU Dresden
+- Master's thesis at Infineon Technologies and Institute of Automation (TU Dresden): lightweight vehicle tracking on the AURIX TC4Dx embedded platform
 
 ### Connect with me
 
